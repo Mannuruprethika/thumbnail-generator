@@ -1,0 +1,8 @@
+venv/
+videos/
+out/
+*.mp4
+*.mkv
+*.avi
+__pycache__/
+*.pyc
